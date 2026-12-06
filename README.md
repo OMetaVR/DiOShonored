@@ -110,6 +110,10 @@ passion project, made out of love for these games, with one goal: letting people
 don't own it, please [buy it on Steam](https://store.steampowered.com/app/205100/Dishonored/); it is still one of the best
 games ever made.
 
+If at any point one of the companies wishes to take this project down, that is their choice and I will honor it as soon as I
+am made aware of it. I don't create this out of malice nor to support piracy, this is still my favorite stealth game to this
+day. I hope this project can be enjoyed by others, but if it must stay personal that will be respected.
+
 ## Credits
 
 - **App icon**: the Outsider's mark, from a wallpaper shared on Reddit
